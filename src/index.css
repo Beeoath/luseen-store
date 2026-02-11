@@ -1,0 +1,9 @@
+/* 
+  Base styles are handled by Tailwind CDN in index.html.
+  This file ensures the import in main.tsx works correctly.
+*/
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
